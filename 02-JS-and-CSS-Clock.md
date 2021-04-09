@@ -16,7 +16,11 @@
 
 
 # More
-## BONUS
+
+## BONUS by me
 ### Improve flickering on 0 seconds/minutes/hours
 * Implement if-statements for each handle on 90 degrees to remove transition by adding notransition class.
 * Implement if-statements for each handle on 96 degrees to re-add transition by removing notransition class.
+
+## Links and Resources
+* [DevTools Shortcuts](https://developer.chrome.com/docs/devtools/shortcuts/)
