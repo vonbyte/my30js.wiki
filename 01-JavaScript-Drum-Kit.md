@@ -1,12 +1,14 @@
 # What I learned
 
-## the `<kbd>` tag
+## HTML
+### the `<kbd>` tag
 
 The HTML Keyboard Input element (`<kbd>`) represents a span of inline text denoting textual user input from a keyboard, voice input, or any other text entry device. By convention, the user agent defaults to rendering the contents of a `<kbd>` element using its default monospace font, although this is not mandated by the HTML standard.
 
 Source: [Mozilla](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/kbd)
 
-## the `transitionend`-Event
+## JS
+### the `transitionend`-Event
 The transitionend event is fired when a CSS transition has completed. In the case where a transition is removed before completion, such as if the transition-property is removed or display is set to none, then the event will not be generated.
 
 The transitionend event is fired in both directions - as it finishes transitioning to the transitioned state, and when it fully reverts to the default or non-transitioned state. If there is no transition delay or duration, if both are 0s or neither is declared, there is no transition, and none of the transition events are fired.  If the transitioncancel event is fired, the transitionend event will not fire.
