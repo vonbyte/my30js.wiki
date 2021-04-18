@@ -2,12 +2,12 @@
 
 ## JavaScript
 
-###`Array.sort` 
+### `Array.sort` 
 * will produce an incorrect result when sorting numbers.
 * provide a "compare function"
 * This method changes the original array.
 
-###`Array.reduce` 
+### `Array.reduce` 
 * Executes a provided function for each value of the array (from left-to-right).
 * The return value of the function is stored in an accumulator (result/total).
 * Does not execute the function for array elements without values.
